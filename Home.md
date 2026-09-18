@@ -5,19 +5,19 @@ Dieses Wiki enthält die detaillierte Dokumentation zum
 
 ## Inhalt
 
-- [[Installation-and-Usage|Installation & Nutzung]]
-- [[How-it-works|Funktionsweise]]
-- [[FAQ]]
-- [[Troubleshooting]]
+- [Installation & Nutzung](Installation-and-Usage)
+- [Funktionsweise](How-it-works)
+- [FAQ](FAQ)
+- [Troubleshooting](Troubleshooting)
 
 ## Kurzübersicht
 
 | Thema | Link |
 |---|---|
-| Schnellstart | [[Installation-and-Usage|Installation & Nutzung]] |
-| Löschstrategien (Geräte, Dateien, Treiber) | [[How-it-works|Funktionsweise]] |
-| Häufige Fragen | [[FAQ]] |
-| Probleme & Lösungen | [[Troubleshooting]] |
+| Schnellstart | [Installation & Nutzung](Installation-and-Usage) |
+| Löschstrategien (Geräte, Dateien, Treiber) | [Funktionsweise](How-it-works) |
+| Häufige Fragen | [FAQ](FAQ) |
+| Probleme & Lösungen | [Troubleshooting](Troubleshooting) |
 | Änderungshistorie | [CHANGELOG](https://github.com/RoccoAmmon/vmwaretoolscleanup/blob/main/CHANGELOG.md) |
 | Lizenz | [LICENSE](https://github.com/RoccoAmmon/vmwaretoolscleanup/blob/main/LICENSE) |
 
