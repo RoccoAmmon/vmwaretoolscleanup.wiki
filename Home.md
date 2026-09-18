@@ -1,25 +1,25 @@
 # Willkommen im VMware Tools Cleanup Wiki
 
 Dieses Wiki enthält die detaillierte Dokumentation zum
-[VMware Tools Cleanup](../README.md) Projekt.
+[VMware Tools Cleanup](https://github.com/RoccoAmmon/vmwaretoolscleanup) Projekt.
 
 ## Inhalt
 
-- [Installation & Nutzung](./Installation-and-Usage.md)
-- [Funktionsweise](./How-it-works.md)
-- [FAQ](./FAQ.md)
-- [Troubleshooting](./Troubleshooting.md)
+- [[Installation-and-Usage|Installation & Nutzung]]
+- [[How-it-works|Funktionsweise]]
+- [[FAQ]]
+- [[Troubleshooting]]
 
 ## Kurzübersicht
 
 | Thema | Link |
 |---|---|
-| Schnellstart | [Installation & Nutzung](./Installation-and-Usage.md) |
-| Löschstrategien (Geräte, Dateien, Treiber) | [Funktionsweise](./How-it-works.md) |
-| Häufige Fragen | [FAQ](./FAQ.md) |
-| Probleme & Lösungen | [Troubleshooting](./Troubleshooting.md) |
-| Änderungshistorie | [CHANGELOG](../CHANGELOG.md) |
-| Lizenz | [LICENSE](../LICENSE) |
+| Schnellstart | [[Installation-and-Usage|Installation & Nutzung]] |
+| Löschstrategien (Geräte, Dateien, Treiber) | [[How-it-works|Funktionsweise]] |
+| Häufige Fragen | [[FAQ]] |
+| Probleme & Lösungen | [[Troubleshooting]] |
+| Änderungshistorie | [CHANGELOG](https://github.com/RoccoAmmon/vmwaretoolscleanup/blob/main/CHANGELOG.md) |
+| Lizenz | [LICENSE](https://github.com/RoccoAmmon/vmwaretoolscleanup/blob/main/LICENSE) |
 
 ## Wichtigste Eckdaten
 
